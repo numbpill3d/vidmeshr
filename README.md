@@ -7,9 +7,10 @@ A Python module for ingesting, categorizing, remixing, and applying psychedelic 
 - Recursively scans directories for media files
 - Categorizes files into videos, audio, and images
 - Converts static images to video clips with random durations
-- Chops and rearranges video clips based on chaos level
 - Applies psychedelic visual effects to video clips
-- Supports common media formats (JPG, PNG, MP4, MOV, GIF, WAV, MP3)
+- Audio-reactive remixing synchronized to music beats
+- Frame feedback effect for trailing visuals
+- Simple GUI for easy operation
 
 ## Installation
 
@@ -74,7 +75,21 @@ dithered_frame = effects.apply_dithering(frame)
 pixel_sorted_frame = effects.apply_pixel_sort(frame)
 rgb_split_frame = effects.apply_rgb_split(frame)
 vhs_noisy_frame = effects.apply_vhs_noise(frame)
+
+# Apply frame feedback effect
+feedback_clip = effects.apply_frame_feedback(clip, decay_rate=0.5)
 ```
+
+### Using the GUI
+```bash
+python gui_chaos_editor.py
+```
+
+The GUI provides a user-friendly interface with tabs for:
+- Media loading and inspection
+- Remix settings (chaos level, beat synchronization)
+- Effects configuration (frame feedback)
+- Output settings and processing
 
 ## Supported Formats
 
@@ -123,3 +138,11 @@ Main class for applying psychedelic visual effects to video clips.
 - `apply_vhs_noise(frame)`: Add scanlines and static noise
 - `apply_frame_feedback(clip, decay_rate=0.5)`: Apply a frame feedback effect that blends each frame with the previous frame at reduced opacity
 - `apply_random_fx(clip)`: Randomly apply 1-2 effects to a clip with 50% probability
+
+### GUI
+
+The application includes a graphical user interface accessible via:
+
+```bash
+python gui_chaos_editor.py
+```

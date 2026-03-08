@@ -2,3 +2,4 @@ moviepy==1.0.3
 opencv-python>=4.5.0
 Pillow>=8.0.0
 librosa>=0.9.0
+tk>=8.6
